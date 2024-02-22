@@ -36,7 +36,7 @@ HE포탄은 폭발범위와 데미지가 HEAT포탄의 2배로, 기본 5개를 �
 # 아이템
 ![image](https://github.com/yuzy1022/Tank-attack/assets/112682861/454b335b-b87f-4b2c-8d94-c9151e0a7816)
 ![image](https://github.com/yuzy1022/Tank-attack/assets/112682861/255a4b2f-28a1-48be-920f-44c15a0a8f9b)
-![image](https://github.com/yuzy1022/Tank-attack/assets/112682861/f3bf84d1-b415-4916-8799-092a2c5b19bd)
+![image](https://github.com/yuzy1022/Tank-attack/assets/112682861/f3bf84d1-b415-4916-8799-092a2c5b19bd)  
 체력 회복, HE포탄, 체력 업그레이드 아이템이 있으며, 플레이어 주변에서 15\~30초 마다 생성된다.  
 체력 회복은 maxHP의 1/4 회복, HE포탄은 HE포탄 1개 획득, 체력 업그레이드는 maxHP를 20만틈 증가 후 HP를 회복한다.  
 
